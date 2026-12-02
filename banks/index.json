@@ -1,0 +1,67 @@
+{
+  "format": "xrw-bank-index",
+  "version": 1,
+  "updated": "2026-12-03",
+  "banks": [
+    {
+      "id": "jz-k1-module",
+      "kind": "quiz",
+      "name": "教资科一 · 按模块",
+      "desc": "中学综合素质 · 按模块 / 章节整理",
+      "note": "",
+      "count": 850,
+      "size": 1161393,
+      "version": 1,
+      "updated": "2026-12-03",
+      "file": "banks/jz-k1-module.json"
+    },
+    {
+      "id": "jz-k2-module",
+      "kind": "quiz",
+      "name": "教资科二 · 按模块",
+      "desc": "中学教育知识与能力 · 按模块 / 章节整理",
+      "note": "",
+      "count": 630,
+      "size": 931752,
+      "version": 1,
+      "updated": "2026-12-03",
+      "file": "banks/jz-k2-module.json"
+    },
+    {
+      "id": "jz-k1-year",
+      "kind": "quiz",
+      "name": "教资科一 · 按年份",
+      "desc": "中学综合素质 · 按年份顺序整理",
+      "note": "和「按模块」是同一批题，只是排序不同，建议只下一种",
+      "count": 850,
+      "size": 1157087,
+      "version": 1,
+      "updated": "2026-12-03",
+      "file": "banks/jz-k1-year.json"
+    },
+    {
+      "id": "jz-k2-year",
+      "kind": "quiz",
+      "name": "教资科二 · 按年份",
+      "desc": "中学教育知识与能力 · 按年份顺序整理",
+      "note": "和「按模块」是同一批题，只是排序不同，建议只下一种",
+      "count": 630,
+      "size": 921814,
+      "version": 1,
+      "updated": "2026-12-03",
+      "file": "banks/jz-k2-year.json"
+    },
+    {
+      "id": "math7-ch1-rational",
+      "kind": "recite",
+      "name": "初一数学 第一章 有理数",
+      "desc": "人教版初一数学 · 第一章 有理数（含 15 张原书配图）",
+      "note": "",
+      "count": 90,
+      "size": 160436,
+      "version": 1,
+      "updated": "2026-12-03",
+      "file": "banks/math7-ch1-rational.json"
+    }
+  ]
+}
